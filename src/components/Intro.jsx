@@ -125,7 +125,7 @@ export default function Intro({ onDone, lite }) {
   return (
     <div className="intro" ref={root} role="dialog" aria-label="Opercruit Global introduction">
       <Canvas flat dpr={lite ? 1 : [1, 1.75]} camera={{ position: [0, 0, 6], fov: 45 }}><World prog={prog} lite={lite} /></Canvas>
-      <div className="intro-text"><div className="intro-sub">Connecting Global Talent</div></div>
+      <div className="intro-text"><div className="intro-sub">Global Talent. Shared Growth.</div></div>
       <button className="skip" onClick={skip}>Skip intro</button>
     </div>
   )

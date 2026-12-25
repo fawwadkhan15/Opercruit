@@ -4,7 +4,7 @@ import { industries } from '../data'
 export default function Industries() {
   return (
     <Page>
-      <Hero eyebrow="Industries" title="Expertise across every sector we serve." text="Each industry has its own talent landscape and operational demands. Explore how we adapt." />
+      <Hero eyebrow="Industries" title="Cross-industry recruitment and business support." text="Opercruit Global supports RPO and research requirements across diverse industries. Delivery is tailored to each client, role and market." />
       <section className="sec wrap sec-depth"><div className="grid g3">
         {industries.map(([id, I, n, d], k) => (
           <Reveal key={id} delay={(k % 3) * 0.08}>

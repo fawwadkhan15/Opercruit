@@ -1,6 +1,6 @@
 import { Page, Hero, Head, Tilt, Reveal, Btn } from '../components/UI'
 import { RpoVisual, BpoVisual } from '../components/Visuals3D'
-import { rpo, bpo } from '../data'
+import { rpo, bpo, technology } from '../data'
 
 function Service({ tag, title, text, items, art, steps, label }) {
   return (
@@ -21,5 +21,8 @@ function Service({ tag, title, text, items, art, steps, label }) {
     </Page>
   )
 }
-export const Rpo = () => <Service tag="RPO Services" title="Recruitment, engineered for scale." text="A connected hiring environment: sourcing, screening and management working as one pipeline." items={rpo} art={<RpoVisual />} label="Candidate network" steps={['Understand the role and hiring plan', 'Source across a connected talent network', 'Screen and shortlist qualified candidates', 'Coordinate interviews and offers', 'Report, refine and scale']} />
-export const Bpo = () => <Service tag="BPO Services" title="Operations, running like clockwork." text="A technology-driven operational environment with clear workflows, service levels and live visibility." items={bpo} art={<BpoVisual />} label="Operations dashboard" steps={['Map and document your processes', 'Set service levels and KPIs', 'Transition work with managed onboarding', 'Operate with live dashboards', 'Improve continuously']} />
+export const Rpo = () => <Service tag="RPO Services" title="Recruitment support without borders." text="Flexible, cross-industry recruitment solutions for staffing firms and employers, from research and candidate sourcing to recruitment operations." items={rpo} art={<RpoVisual />} label="Candidate network" steps={['Understand the role and hiring plan', 'Source across a connected talent network', 'Screen and shortlist qualified candidates', 'Coordinate interviews and offers', 'Report, refine and scale']} />
+export const Bpo = () => <Service tag="BPO Services" title="Business support built to adapt." text="Dedicated offshore capacity and practical process support for administrative, commercial and back-office operations." items={bpo} art={<BpoVisual />} label="Operations dashboard" steps={['Map and document your processes', 'Set service levels and KPIs', 'Transition work with managed onboarding', 'Operate with live dashboards', 'Improve continuously']} />
+
+// Uses the existing Service component and existing 3D art; no animation implementation changes.
+export const Technology = () => <Service tag="Technology Solutions" title="Digital solutions for modern business." text="Websites, web and mobile applications, custom software, integrations and practical AI-powered automation — scoped around the needs of your business." items={technology} art={<BpoVisual />} label="Digital delivery" steps={['Discover the business challenge', 'Define scope and technical requirements', 'Design and develop the solution', 'Test, review and prepare for deployment', 'Maintain, support and improve as agreed']} />

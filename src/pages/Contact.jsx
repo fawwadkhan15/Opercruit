@@ -35,7 +35,7 @@ export default function Contact() {
   )
   return (
     <Page>
-      <Hero eyebrow="Contact Us" title="Let's Talk Business" text="Tell us what you need and we'll respond with a tailored approach." />
+      <Hero eyebrow="Contact Us" title="Let's Talk Business" text="Tell us about your recruitment, offshore operations or technology requirements so we can explore a suitable approach." />
       <section className="sec wrap">
         <div className="card form">
           <AnimatePresence mode="wait">
@@ -53,7 +53,7 @@ export default function Contact() {
                 <div className="grid g2">{field('company', 'Company Name', { autoComplete: 'organization' })}
                   <label className="field">Service Required
                     <select value={v.service} onChange={set('service')} aria-invalid={!!err.service}>
-                      <option value="">Select…</option><option>RPO Services</option><option>BPO Services</option><option>RPO + BPO</option><option>Other</option>
+                      <option value="">Select…</option><option>Recruitment Process Outsourcing</option><option>Recruitment Research & Resourcing</option><option>180° / 360° Recruitment Support</option><option>Dedicated Offshore Workforce</option><option>Business Process Outsourcing</option><option>Business Development</option><option>Web Development</option><option>Mobile & Web App Development</option><option>Custom Software & Integrations</option><option>AI & Workflow Automation</option><option>IT Consulting</option><option>Other / Multiple Services</option>
                     </select>{err.service && <span className="err" role="alert"><AlertCircle size={14} /> {err.service}</span>}</label></div>
                 <label className="field">Message<textarea rows="5" value={v.message} onChange={set('message')} aria-invalid={!!err.message} />{err.message && <span className="err" role="alert"><AlertCircle size={14} /> {err.message}</span>}</label>
                 {state === 'fail' && <p className="err" role="alert">Sending failed. Please try again or email us directly.</p>}

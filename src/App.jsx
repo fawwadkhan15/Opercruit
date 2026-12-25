@@ -15,6 +15,10 @@ const Industries = lazy(() => import('./pages/Industries'))
 const Contact = lazy(() => import('./pages/Contact'))
 const Rpo = lazy(() => import('./pages/Services').then((m) => ({ default: m.Rpo })))
 const Bpo = lazy(() => import('./pages/Services').then((m) => ({ default: m.Bpo })))
+const Technology = lazy(() => import('./pages/Services').then((m) => ({ default: m.Technology })))
+const Privacy = lazy(() => import('./pages/Legal').then((m) => ({ default: m.Privacy })))
+const Cookies = lazy(() => import('./pages/Legal').then((m) => ({ default: m.Cookies })))
+const Terms = lazy(() => import('./pages/Legal').then((m) => ({ default: m.Terms })))
 
 // If WebGL is unavailable the site still works with a CSS background.
 class Boundary extends Component {
@@ -54,8 +58,12 @@ export default function App() {
               <Route path="/about" element={<About />} />
               <Route path="/rpo" element={<Rpo />} />
               <Route path="/bpo" element={<Bpo />} />
+              <Route path="/technology" element={<Technology />} />
               <Route path="/industries" element={<Industries />} />
               <Route path="/contact" element={<Contact />} />
+              <Route path="/privacy" element={<Privacy />} />
+              <Route path="/cookies" element={<Cookies />} />
+              <Route path="/terms" element={<Terms />} />
               <Route path="*" element={<Home />} />
             </Routes>
           </Suspense>

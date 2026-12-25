@@ -5,7 +5,7 @@ import { Menu, X, ChevronDown } from 'lucide-react'
 import { Logo } from './UI'
 import { industries } from '../data'
 
-const links = [['/', 'Home'], ['/about', 'About Us'], ['/rpo', 'RPO Services'], ['/bpo', 'BPO Services'], ['/industries', 'Industries'], ['/contact', 'Contact Us']]
+const links = [['/', 'Home'], ['/about', 'About Us'], ['/rpo', 'RPO Services'], ['/bpo', 'BPO Services'], ['/technology', 'Technology'], ['/industries', 'Industries'], ['/contact', 'Contact Us']]
 
 export default function Nav() {
   const [solid, setSolid] = useState(false)
